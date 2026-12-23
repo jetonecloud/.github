@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://jetonecloud.com">
-    <img src="https://avatars.githubusercontent.com/u/244311199?s=200&v=4" alt="Jet1" height="88">
+    <kbd><img src="https://avatars.githubusercontent.com/u/244311199?s=400&v=4" alt="Jet1" height="120"></kbd>
   </a>
 </p>
 
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://jetonecloud.com/book"><img alt="Book a technical review" src="https://img.shields.io/badge/Book%20a%20technical%20review-2563eb?style=for-the-badge"></a>
-  <a href="https://jetonecloud.com"><img alt="Website" src="https://img.shields.io/badge/Website-334155?style=for-the-badge"></a>
-  <a href="https://jetonecloud.com/case-studies/zero-downtime-deployment-on-aws/"><img alt="Case study" src="https://img.shields.io/badge/Case%20study-334155?style=for-the-badge"></a>
+  <a href="https://jetonecloud.com/book"><kbd><br>&nbsp;&nbsp;<img alt="" width="14" src="https://api.iconify.design/lucide/calendar.svg?color=%232563eb">&nbsp; <b>Book a technical review</b> &nbsp;&nbsp;<br><br></kbd></a>&nbsp;
+  <a href="https://jetonecloud.com"><kbd><br>&nbsp;&nbsp;<img alt="" width="14" src="https://api.iconify.design/lucide/globe.svg?color=%232563eb">&nbsp; Website &nbsp;&nbsp;<br><br></kbd></a>&nbsp;
+  <a href="https://jetonecloud.com/case-studies/zero-downtime-deployment-on-aws/"><kbd><br>&nbsp;&nbsp;<img alt="" width="14" src="https://api.iconify.design/lucide/file-text.svg?color=%232563eb">&nbsp; Case study &nbsp;&nbsp;<br><br></kbd></a>
 </p>
 
 ---
@@ -31,19 +31,6 @@ Jet1 is a managed DevOps team. We take SLA-backed ownership of the parts of a pl
 
 > [!NOTE]
 > Everything we build lives in your repositories and your AWS accounts. If you stop working with us, there's nothing to migrate. Month to month, no lock-in.
-
-## <img alt="" width="22" src="https://api.iconify.design/lucide/chart-line.svg?color=%232563eb"> Proof: FTL Transport
-
-A full truck load freight platform in Australia, running 24/7 for dispatchers, drivers and customers.
-
-| | Before | After |
-| --- | --- | --- |
-| **Deploy downtime** | 45–120 sec | **0 sec** |
-| **Rollback** | 15–30 min, manual | **Under 90 sec, automatic** |
-| **API latency** | 310 ms | **121 ms** |
-| **Error rate under load** | 3.8% | **0.1%** |
-
-[Read the case study →](https://jetonecloud.com/case-studies/zero-downtime-deployment-on-aws/)
 
 ## <img alt="" width="22" src="https://api.iconify.design/lucide/package-open.svg?color=%232563eb"> Open source
 
